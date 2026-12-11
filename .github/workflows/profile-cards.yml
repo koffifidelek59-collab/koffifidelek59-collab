@@ -1,0 +1,22 @@
+# Generates the GitHub statistics and language cards and commits them to profile-summary-card-output/.
+# The README reads the cards from this repository, so they no longer depend on a shared public server.
+name: Generate profile summary cards
+
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
