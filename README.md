@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#projects">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Python+bootcamp+instructor+%C2%B7+IMP-EGH;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
   </a>
 </p>
 
@@ -25,13 +25,17 @@
   <a href="certificates/02_Climate_Change_AI_Summer_School.jpg"><img src="https://img.shields.io/badge/Climate%20Change%20AI-Summer%20School%202026-0F766E?style=flat-square" alt="Climate Change AI Summer School 2026"/></a>
   <a href="certificates/03_HSLU_AI_Data_Science_Engineering.jpg"><img src="https://img.shields.io/badge/HSLU%20%C2%B7%20EIT-AI%20in%20Data%20Science-0A66C2?style=flat-square" alt="HSLU and EIT Deep Tech Talent: AI in Data Science"/></a>
   <a href="certificates/05_AGGF_Africa_Green_Growth_Fellowship.jpg"><img src="https://img.shields.io/badge/Fellow-Africa%20Green%20Growth%202026-2EA44F?style=flat-square" alt="Africa Green Growth Fellowship 2026"/></a>
+  <a href="certificates/10_CCG_Off-Grid_Systems_MicroGridsPy.jpg"><img src="https://img.shields.io/badge/Climate%20Compatible%20Growth-MicroGridsPy%2093.13-C8102E?style=flat-square" alt="Climate Compatible Growth: Off-Grid Systems Modelling with MicroGridsPy, score 93.13"/></a>
+  <a href="certificates/11_AGLA_Africa_Green_Leaders_Academy.jpg"><img src="https://img.shields.io/badge/Africa%20Green%20Leaders%20Academy-Cohort%201-15803D?style=flat-square" alt="Africa Green Leaders Academy, Cohort 1"/></a>
 </p>
 
 <p align="center">
   <a href="#about"><b>About</b></a> &nbsp;•&nbsp;
   <a href="#impact"><b>Impact</b></a> &nbsp;•&nbsp;
   <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
-  <a href="#internship"><b>Internship</b></a> &nbsp;•&nbsp;
+  <a href="#amdor"><b>AMDOR</b></a> &nbsp;•&nbsp;
+  <a href="#internship"><b>VOLTIX</b></a> &nbsp;•&nbsp;
+  <a href="#teaching"><b>Teaching</b></a> &nbsp;•&nbsp;
   <a href="#energy"><b>Energy & AI</b></a> &nbsp;•&nbsp;
   <a href="#certifications"><b>Certifications</b></a> &nbsp;•&nbsp;
   <a href="#skills"><b>Skills</b></a> &nbsp;•&nbsp;
@@ -63,11 +67,13 @@ master:   Energy & Green Hydrogen
           (System Analysis), WASCAL
 engineer: Master 2 Electrical Eng.,
           Automation & Computer Science
-now:      Data Analysis Internship,
-          VOLTIX 2026
+now:      Data Science Internship,
+          AMDOR Analytics 2026
+teaches:  Python Bootcamp for Energy
+          Systems Analysis, IMP-EGH
 based:    Abidjan · Niamey
 speaks:   French (native), English (professional)
-open_to:  [roles, internships, research]
+open_to:  [roles, internships, research, teaching]
 ```
 
 </td>
@@ -121,7 +127,15 @@ open_to:  [roles, internships, research]
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=16%2C715" alt="16,715"/><br><sub>video-game releases<br>modelled</sub></td>
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=3%2C754" alt="3,754"/><br><sub>films<br>analysed</sub></td>
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=0.8315" alt="0.8315"/><br><sub>AUC: NFL draft model<br>(GCI World, U. Tokyo)</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=17" alt="17"/><br><sub>certificates and<br>courses in 2026</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=19" alt="19"/><br><sub>certificates and<br>courses in 2026</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=10%2C000" alt="10,000"/><br><sub>machine operations<br>scored for failure risk</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=72+%25" alt="72 %"/><br><sub>of failures caught in the<br>riskiest 2 % of operations</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=64%2C000" alt="64,000"/><br><sub>customers in an<br>uplift experiment</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=%2B445" alt="+445"/><br><sub>extra visits from<br>targeted e-mails</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=15+days" alt="15 days"/><br><sub>Python bootcamp<br>taught at IMP-EGH</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=93.13" alt="93.13"/><br><sub>score: off-grid modelling<br>with MicroGridsPy</sub></td>
   </tr>
 </table>
 
@@ -132,6 +146,8 @@ open_to:  [roles, internships, research]
 
 | | Role | Organisation | What I did |
 | :-: | :-- | :-- | :-- |
+| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, saved models, APIs and LaTeX reports ([see below](#amdor)) |
+| 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
 | 📊 | **Data Analysis Intern**<br><sub>2026</sub> | VOLTIX | Twelve end-to-end projects: cleaning, statistics, Power BI, Excel and HTML dashboards, LaTeX reports ([see below](#internship)) |
 | 🤖 | **Research Intern**<br><sub>2025 · 6 months</sub> | Lab-Tech Laboratory, Félix Houphouët-Boigny University, Abidjan | AI-based fault diagnosis of squirrel-cage induction motors: **96.3 % accuracy** with an MLP (Python, TensorFlow, scikit-learn), experimental validation and thesis |
 | 🏆 | **ML competitor**<br><sub>2026</sub> | GCI World, Matsuo-Iwasawa Laboratory, University of Tokyo | NFL draft prediction for 3,477 college players: CatBoost, XGBoost and Extra Trees, **OOF AUC 0.8315** (bootstrap, DeLong test); target leakage diagnosed and fixed, unit tests for reproducibility |
@@ -264,6 +280,52 @@ open_to:  [roles, internships, research]
 
 ---
 
+<a name="amdor"></a>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Right.png" width="32" alt=""/> Data Science Internship · AMDOR Analytics 2026
+
+<sub>One business case per week, from the supplied data to a decision: validation design, models compared fairly, uncertainty quantified, a saved model, a report and a Friday presentation.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/koffifidelek59-collab/amdor-machine-failure">
+        <img src="https://raw.githubusercontent.com/koffifidelek59-collab/amdor-machine-failure/main/figures/fig09_inspection.png" alt="Capture curve: failures caught when the riskiest operations are inspected first"/>
+      </a>
+      <h3>⚙️ <a href="https://github.com/koffifidelek59-collab/amdor-machine-failure">Machine Failure Prediction</a></h3>
+      <p><strong>Week 1 · Which operations should maintenance inspect first, and when should the tool be replaced?</strong></p>
+      <ul>
+        <li>10,000 operations (AI4I 2020); post-event failure flags excluded to avoid leakage</li>
+        <li>Physical features lift PR-AUC from 0.80 to 0.90; chronological test: 28 of 39 failures, 4 false alarms</li>
+        <li>The riskiest 2 % of operations hold 72 % of the failures</li>
+        <li>Kaplan-Meier: replacing tools at 197 min cuts the cost by 57 to 87 %</li>
+      </ul>
+      <img src="https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/SHAP-6A4C93?style=flat-square" alt="SHAP"/>
+      <img src="https://img.shields.io/badge/Survival%20analysis-1F4E79?style=flat-square" alt="Survival analysis"/>
+      <img src="https://img.shields.io/badge/Report-18%20pages-B51963?style=flat-square" alt="Report, 18 pages"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/koffifidelek59-collab/amdor-email-uplift">
+        <img src="https://raw.githubusercontent.com/koffifidelek59-collab/amdor-email-uplift/main/figures/fig08_qini.png" alt="Qini curve of the uplift model on the hold-out"/>
+      </a>
+      <h3>📬 <a href="https://github.com/koffifidelek59-collab/amdor-email-uplift">E-mail Uplift Modelling</a></h3>
+      <p><strong>Week 2 · Which customers does the e-mail actually change, and who should get the next one?</strong></p>
+      <ul>
+        <li>64,000-customer randomised experiment, balance checked (largest SMD 0.015)</li>
+        <li>Only the purchase mix changes the effect (+9.2 vs +4.2 points), confirmed with Holm-corrected tests</li>
+        <li>Top 30 % of the T-learner: +8.4 points vs +6.1 at random, about 445 more visits</li>
+        <li>S-, T-, X-learners vs LightGBM; saved model, FastAPI endpoint and list script</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Causal%20ML-6A4C93?style=flat-square" alt="Causal machine learning"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Report-21%20pages-B51963?style=flat-square" alt="Report, 21 pages"/>
+    </td>
+  </tr>
+</table>
+
+---
+
 <a name="internship"></a>
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20File%20Box.png" width="32" alt=""/> Data Analysis Internship · VOLTIX 2026
 
@@ -281,6 +343,46 @@ open_to:  [roles, internships, research]
 | 🛒 | **[Customer analytics](https://github.com/koffifidelek59-collab/customer-analytics)** | 2,150 records | Quality gate with automated alerts | Airflow · Grafana · dashboard |
 | 🎬 | **[Movie analytics](https://github.com/koffifidelek59-collab/movie-analytics)** | 3,754 films | Median ROI 2.27x | Power BI · LaTeX report |
 | 🎮 | **[Video game market](https://github.com/koffifidelek59-collab/video-game-analytics)** | 16,715 releases | Sales fell 60 % after the 2008 peak | Power BI · LaTeX report |
+
+---
+
+<a name="teaching"></a>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> Teaching · Python Bootcamp for Energy Systems Analysis
+
+<sub>Course I designed and taught for the <b>Systems Analysis for Green Hydrogen</b> track (Semester 3) of the International Master Programme in Energy and Green Hydrogen (IMP-EGH), Abdou Moumouni University, Niamey. Language: English.</sub>
+
+<p align="center">
+  <img src="teaching/python_bootcamp_kickoff.jpg" width="49%" alt="Python Bootcamp kick-off slide: Python for Energy Systems Analysis, from the first line of code to PyPSA in 15 days"/>
+  <img src="teaching/python_bootcamp_programme.jpg" width="49%" alt="Programme of the bootcamp: fifteen days in three weeks"/>
+</p>
+
+**From the first line of code to an optimisation model of a solar-hydrogen system with PyPSA, in 15 days, always on West African energy data.** No prior programming experience required; about 6 hours of contact time per day (lecture with live coding, supervised exercises, correction and quiz).
+
+| Week | Days | Energy application |
+| :-: | :-- | :-- |
+| **1 · Python itself** | Getting started · data structures · control flow · functions and modules · files and errors | unit conversions, mini-grid load profile, hour-by-hour PV-battery simulation, LCOE, raw NASA POWER API file |
+| **2 · Data and figures** | Classes · NumPy · Matplotlib · pandas I · pandas II | PV, battery and electrolyser objects, a year of PV in Niamey, West African power plants, 5 years of hourly weather in 4 cities |
+| **3 · Models and practice** | Statistics · SciPy · optimisation · PyPSA · best practices and capstone | PEM polarisation curve, merit order, cost-optimal mini-grid (linopy, HiGHS), mini-grid with hydrogen, **LCOH of solar hydrogen in 4 cities** |
+
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>16</strong><br><sub>slide decks with real outputs and speaker notes</sub></td>
+    <td align="center" width="25%"><strong>15 + 15</strong><br><sub>course notes with quizzes · executed lesson notebooks</sub></td>
+    <td align="center" width="25%"><strong>135</strong><br><sub>exercises (★ to ★★★) with self-check cells, and their solutions</sub></td>
+    <td align="center" width="25%"><strong>15 + 1</strong><br><sub>teacher guides · teacher handbook</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🧩 What the material looks like</b> <sub>(click to expand)</sub></summary>
+<br>
+
+- **Real data:** NASA POWER hourly and daily weather, Global Power Plant Database (WRI), Our World in Data, World Bank access to electricity, PyPSA technology costs 2030; teaching datasets clearly marked `SYNTHETIC_`, each folder with a data README (sources, licences).
+- **Notebooks with one layout:** overview, study goals, titled and commented code cells, "Reading the output" after every key result, 🔮 *Predict* and ✍️ *Your turn* prompts, a capstone thread and references.
+- **Capstone package `solarh2`:** a five-step pipeline (data, PV, electrolysis, economics, study) with type-annotated, documented functions, checked with ruff and covered by pytest tests.
+- **Reproducible set-up:** a conda environment and a `check_installation.py` script (22 checks) before Day 1.
+
+</details>
 
 ---
 
@@ -353,6 +455,8 @@ flowchart LR
       <img src="https://img.shields.io/badge/statsmodels-4051B5?style=flat-square" alt="statsmodels"/>
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
       <img src="https://img.shields.io/badge/XGBoost-3776AB?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" alt="LightGBM"/>
+      <img src="https://img.shields.io/badge/Uplift%20modelling-6A4C93?style=flat-square" alt="Uplift modelling"/>
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
       <br><br>
       <strong>Visualization and BI</strong><br><br>
@@ -371,6 +475,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
       <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
       <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
       <br><br>
       <strong>Engineering and scientific computing</strong><br><br>
       <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
@@ -384,6 +489,8 @@ flowchart LR
       <img src="https://img.shields.io/badge/HOMER%20Pro-Hybrid%20Systems-1F4E79?style=flat-square" alt="HOMER Pro"/>
       <img src="https://img.shields.io/badge/PVsyst-PV%20Analysis-1F4E79?style=flat-square" alt="PVsyst"/>
       <img src="https://img.shields.io/badge/OSeMOSYS-Energy%20Modelling-1F4E79?style=flat-square" alt="OSeMOSYS"/>
+      <img src="https://img.shields.io/badge/MicroGridsPy-Off--grid%20Systems-1F4E79?style=flat-square" alt="MicroGridsPy"/>
+      <img src="https://img.shields.io/badge/linopy%20%C2%B7%20HiGHS-Optimisation-1F4E79?style=flat-square" alt="linopy and HiGHS"/>
       <br><br>
       <strong>Electronics and embedded</strong><br><br>
       <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
@@ -413,6 +520,8 @@ flowchart LR
 | 🌍 | **[Climate Change AI Virtual Summer School](certificates/02_Climate_Change_AI_Summer_School.jpg)** · [modules](certificates/02b_Climate_Change_AI_Summer_School_modules.jpg) | **Climate Change AI** · 24 modules, incl. AI for Power & Energy Systems | Jul to Aug 2026 |
 | 🤖 | **[AI Applications in Data Science and Engineering](certificates/03_HSLU_AI_Data_Science_Engineering.jpg)** | **Lucerne University of Applied Sciences and Arts** · EIT Deep Tech Talent Initiative | Jul 2026 |
 | 🧪 | **[AI Applications in Material Science and Engineering](certificates/04_HSLU_AI_Material_Science_Engineering.jpg)** | **Lucerne University of Applied Sciences and Arts** · EIT Deep Tech Talent Initiative | Jul 2026 |
+| 🔋 | **[Off-Grid Systems Modelling with MicroGridsPy (score 93.13)](certificates/10_CCG_Off-Grid_Systems_MicroGridsPy.jpg)** | **Climate Compatible Growth** (UK aid), with Politecnico di Milano | Oct 2026 |
+| 🌿 | **[Africa Green Leaders Academy (AGLA), Cohort 1](certificates/11_AGLA_Africa_Green_Leaders_Academy.jpg)** | **Youth Climate Movement** · community-based climate project, certificate YCM/AGLA/2026/C1/011 | Nov 2026 |
 | 🌱 | **[Africa Green Growth Fellowship (AGGF), Cohort 1](certificates/05_AGGF_Africa_Green_Growth_Fellowship.jpg)** | **United Youth Initiative for Africa** · five-week programme | Jun 2026 |
 | 🌡️ | **[FXB Climate Advocates (francophone programme)](certificates/06_FXB_Climate_Advocates.jpg)** | **FXB Global** | Summer 2026 |
 | 🎓 | **[AI in Education](certificates/07_DIGI-FACE_Kings_College_AI_in_Education.jpg)** | **DIGI-FACE** · King's College London AI in Education Lab | Jul 2026 |
@@ -449,6 +558,11 @@ flowchart LR
 <td><a href="certificates/07_DIGI-FACE_Kings_College_AI_in_Education.jpg"><img src="certificates/07_DIGI-FACE_Kings_College_AI_in_Education.jpg" alt="AI in Education, DIGI-FACE and King's College London"/></a></td>
 <td><a href="certificates/08_Pro-RUWA_Sustainable_Resource_Use.jpg"><img src="certificates/08_Pro-RUWA_Sustainable_Resource_Use.jpg" alt="Pro-RUWA, sustainable resource use"/></a></td>
 <td><a href="certificates/09_ACE-FUELS_Clean_Energy_Value_Chain.jpg"><img src="certificates/09_ACE-FUELS_Clean_Energy_Value_Chain.jpg" alt="ACE-FUELS, Clean Energy Value Chain"/></a></td>
+</tr>
+<tr>
+<td><a href="certificates/10_CCG_Off-Grid_Systems_MicroGridsPy.jpg"><img src="certificates/10_CCG_Off-Grid_Systems_MicroGridsPy.jpg" alt="Climate Compatible Growth, Off-Grid Systems Modelling with MicroGridsPy"/></a></td>
+<td><a href="certificates/11_AGLA_Africa_Green_Leaders_Academy.jpg"><img src="certificates/11_AGLA_Africa_Green_Leaders_Academy.jpg" alt="Africa Green Leaders Academy, Cohort 1"/></a></td>
+<td></td>
 </tr>
 </table>
 
@@ -508,7 +622,7 @@ Advanced machine learning · Time-series forecasting · Energy-system modelling 
 <a name="collab"></a>
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Incoming%20Envelope.png" width="32" alt=""/> Let's work together
 
-I am open to **roles, internships and research collaborations** in **energy data analytics, renewable energy, green hydrogen, energy-system modelling, machine learning and forecasting**, especially where engineering and data science must work hand in hand.
+I am open to **roles, internships, research collaborations and teaching** in **energy data analytics, renewable energy, green hydrogen, energy-system modelling, machine learning and forecasting**, especially where engineering and data science must work hand in hand.
 
 **Best way to reach me:** a short message on LinkedIn or by email with the context of your project. I reply quickly.
 
