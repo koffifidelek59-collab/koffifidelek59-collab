@@ -147,7 +147,7 @@ open_to:  [roles, internships, research, teaching]
 | | Role | Organisation | What I did |
 | :-: | :-- | :-- | :-- |
 | 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, saved models, APIs and LaTeX reports ([see below](#amdor)) |
-| 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
+| 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>Nov 2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
 | 📊 | **Data Analysis Intern**<br><sub>2026</sub> | VOLTIX | Twelve end-to-end projects: cleaning, statistics, Power BI, Excel and HTML dashboards, LaTeX reports ([see below](#internship)) |
 | 🤖 | **Research Intern**<br><sub>2025 · 6 months</sub> | Lab-Tech Laboratory, Félix Houphouët-Boigny University, Abidjan | AI-based fault diagnosis of squirrel-cage induction motors: **96.3 % accuracy** with an MLP (Python, TensorFlow, scikit-learn), experimental validation and thesis |
 | 🏆 | **ML competitor**<br><sub>2026</sub> | GCI World, Matsuo-Iwasawa Laboratory, University of Tokyo | NFL draft prediction for 3,477 college players: CatBoost, XGBoost and Extra Trees, **OOF AUC 0.8315** (bootstrap, DeLong test); target leakage diagnosed and fixed, unit tests for reproducibility |
@@ -349,7 +349,7 @@ open_to:  [roles, internships, research, teaching]
 <a name="teaching"></a>
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> Teaching · Python Bootcamp for Energy Systems Analysis
 
-<sub>Course I designed and taught for the <b>Systems Analysis for Green Hydrogen</b> track (Semester 3) of the International Master Programme in Energy and Green Hydrogen (IMP-EGH), Abdou Moumouni University, Niamey. Language: English.</sub>
+<sub>Course I designed and taught in <b>November 2026</b> for the <b>Systems Analysis for Green Hydrogen</b> track (Semester 3) of the International Master Programme in Energy and Green Hydrogen (IMP-EGH), Abdou Moumouni University, Niamey. Language: English.</sub>
 
 <p align="center">
   <img src="teaching/python_bootcamp_kickoff.jpg" width="49%" alt="Python Bootcamp kick-off slide: Python for Energy Systems Analysis, from the first line of code to PyPSA in 15 days"/>
@@ -643,8 +643,14 @@ koffifidelek59@gmail.com
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="32" alt=""/> GitHub activity
 
 <p align="center">
-  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=koffifidelek59-collab&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=0A66C2&icon_color=0E7490" width="48%" alt="GitHub statistics"/></a>
-  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koffifidelek59-collab&layout=compact&hide_border=true&theme=transparent&title_color=0A66C2" width="48%" alt="Top languages"/></a>
+  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"/>
+    <img src="profile-summary-card-output/github/3-stats.svg" width="48%" alt="GitHub statistics"/>
+  </picture></a>
+  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+    <img src="profile-summary-card-output/github/1-repos-per-language.svg" width="48%" alt="Repositories per language"/>
+  </picture></a>
 </p>
 
 <p align="center">
