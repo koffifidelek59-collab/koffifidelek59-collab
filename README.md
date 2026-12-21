@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#projects">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Python+bootcamp+instructor+%C2%B7+IMP-EGH;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Python+bootcamp+instructor+%C2%B7+IMP-EGH;Data+Science+Intern+%C2%B7+AMDOR+Analytics+%C2%B7+3+case+studies+shipped;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
   </a>
 </p>
 
@@ -21,6 +21,7 @@
 </p>
 
 <p align="center">
+  <a href="#amdor"><img src="https://img.shields.io/badge/AMDOR%20Analytics-Data%20Science%20Internship%20%C2%B7%20completed-6A4C93?style=flat-square" alt="AMDOR Analytics Data Science Internship, completed"/></a>
   <a href="certificates/01_GCI_World_University_of_Tokyo.jpg"><img src="https://img.shields.io/badge/Univ.%20of%20Tokyo-GCI%20World%202026-1F2937?style=flat-square" alt="University of Tokyo GCI World 2026"/></a>
   <a href="certificates/02_Climate_Change_AI_Summer_School.jpg"><img src="https://img.shields.io/badge/Climate%20Change%20AI-Summer%20School%202026-0F766E?style=flat-square" alt="Climate Change AI Summer School 2026"/></a>
   <a href="certificates/03_HSLU_AI_Data_Science_Engineering.jpg"><img src="https://img.shields.io/badge/HSLU%20%C2%B7%20EIT-AI%20in%20Data%20Science-0A66C2?style=flat-square" alt="HSLU and EIT Deep Tech Talent: AI in Data Science"/></a>
@@ -67,8 +68,9 @@ master:   Energy & Green Hydrogen
           (System Analysis), WASCAL
 engineer: Master 2 Electrical Eng.,
           Automation & Computer Science
-now:      Data Science Internship,
-          AMDOR Analytics 2026
+recent:   Data Science Internship,
+          AMDOR Analytics 2026 (completed,
+          3 case studies shipped)
 teaches:  Python Bootcamp for Energy
           Systems Analysis, IMP-EGH
 based:    Abidjan · Niamey
@@ -113,6 +115,16 @@ open_to:  [roles, internships, research, teaching]
       <sub>Solar PV sizing, Power-to-X pathways, electrolysis, hydrogen safety and energy-system modelling.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🧪 Honest evaluation</strong><br>
+      <sub>Splits that match the real question (by patient, by time), choices made by cross-validation with a rule fixed in advance, a test set used once, and uncertainty reported with every headline number.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>🤝 Cross-team delivery</strong><br>
+      <sub>Models handed over as one package with a contract, checks and integration tests, then validated with the app team: joint test 7 / 7 with AI Engineering at AMDOR.</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -154,7 +166,7 @@ open_to:  [roles, internships, research, teaching]
 
 | | Role | Organisation | What I did |
 | :-: | :-- | :-- | :-- |
-| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, and 30-day hospital readmission risk on 101,766 encounters, delivered as a team model, a hand-off package and an API integrated in the app with AI Engineering (joint test 7/7); saved models, APIs and LaTeX reports ([see below](#amdor)) |
+| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026 · completed</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, and 30-day hospital readmission risk on 101,766 encounters, delivered as a team model, a hand-off package and an API integrated in the app with AI Engineering (joint test 7/7); saved models, APIs and LaTeX reports ([see below](#amdor)) |
 | 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>Nov 2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
 | 📊 | **Data Analysis Intern**<br><sub>2026</sub> | VOLTIX | Twelve end-to-end projects: cleaning, statistics, Power BI, Excel and HTML dashboards, LaTeX reports ([see below](#internship)) |
 | 🤖 | **Research Intern**<br><sub>2025 · 6 months</sub> | Lab-Tech Laboratory, Félix Houphouët-Boigny University, Abidjan | AI-based fault diagnosis of squirrel-cage induction motors: **96.3 % accuracy** with an MLP (Python, TensorFlow, scikit-learn), experimental validation and thesis |
@@ -319,6 +331,21 @@ open_to:  [roles, internships, research, teaching]
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Right.png" width="32" alt=""/> Data Science Internship · AMDOR Analytics 2026
 
 <sub>One business case per week, from the supplied data to a decision: validation design, models compared fairly, uncertainty quantified, a saved model, a report and a Friday presentation.</sub>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-completed-22C55E?style=flat-square" alt="Status: completed"/>
+  <img src="https://img.shields.io/badge/Duration-28%20Nov%20to%2020%20Dec%202026-0A66C2?style=flat-square" alt="28 November to 20 December 2026"/>
+  <img src="https://img.shields.io/badge/Case%20studies-3-0E7490?style=flat-square" alt="Three case studies"/>
+  <img src="https://img.shields.io/badge/Public%20repositories-3-181717?style=flat-square&logo=github&logoColor=white" alt="Three public repositories"/>
+  <img src="https://img.shields.io/badge/Saved%20models-3-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Three saved models"/>
+  <img src="https://img.shields.io/badge/FastAPI%20services-2-009688?style=flat-square&logo=fastapi&logoColor=white" alt="Two FastAPI services"/>
+</p>
+
+| Week | Business question | Method | Headline result | Delivered |
+| :-: | :-- | :-- | :-- | :-- |
+| **1** | [Which machine operations should maintenance inspect first?](https://github.com/koffifidelek59-collab/amdor-machine-failure) | XGBoost with physical features, chronological test, SHAP, Kaplan-Meier | The riskiest 2 % of operations hold **72 %** of the failures | Notebook, saved model, 18-page report |
+| **2** | [Which customers does the e-mail actually change?](https://github.com/koffifidelek59-collab/amdor-email-uplift) | Randomised experiment check, S-, T- and X-learners, Qini curve, bootstrap | Top 30 %: **+8.4 points** vs +6.1 at random, about 445 more visits | Notebook, saved model, API, 21-page report |
+| **3** | [Who comes back to hospital within 30 days?](https://github.com/koffifidelek59-collab/hospital-readmission-ds) | Split by patient, shared folds, threshold by cost, test used once; team project | **ROC-AUC 0.669**, twice the yield of a random call list; joint app test **7 / 7** | Package, API, tests, 14-page report |
 
 <table>
   <tr>
@@ -489,6 +516,7 @@ flowchart LR
 | 📝 **Documented** | Technical report in LaTeX, data dictionary, cleaning log, build guide |
 | ⚖️ **Honest** | Limitations and non-causal readings stated in every project |
 | 🎯 **Decision-oriented** | Each insight linked to evidence, an action and an owner |
+| 📦 **Shippable** | Models delivered as a package with a contract, checks and tests that another team can run, as in the AMDOR joint test with AI Engineering (7 / 7) |
 
 ---
 
