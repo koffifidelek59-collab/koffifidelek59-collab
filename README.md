@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#projects">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Python+bootcamp+instructor+%C2%B7+IMP-EGH;Data+Science+Intern+%C2%B7+AMDOR+Analytics+%C2%B7+3+case+studies+shipped;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=0A66C2&center=true&vCenter=true&width=820&lines=I+turn+energy+and+operational+data+into+decisions;Data+quality+%C2%B7+Statistics+%C2%B7+Decision+dashboards;Trained+by+Univ.+of+Tokyo+%C2%B7+Climate+Change+AI+%C2%B7+HSLU;Machine+learning+for+energy+systems;Python+bootcamp+instructor+%C2%B7+IMP-EGH;Green+hydrogen+%C3%97+Solar+%C3%97+Data" alt="I turn energy and operational data into decisions"/>
   </a>
 </p>
 
@@ -21,7 +21,6 @@
 </p>
 
 <p align="center">
-  <a href="#amdor"><img src="https://img.shields.io/badge/AMDOR%20Analytics-Data%20Science%20Internship%20%C2%B7%20completed-6A4C93?style=flat-square" alt="AMDOR Analytics Data Science Internship, completed"/></a>
   <a href="certificates/01_GCI_World_University_of_Tokyo.jpg"><img src="https://img.shields.io/badge/Univ.%20of%20Tokyo-GCI%20World%202026-1F2937?style=flat-square" alt="University of Tokyo GCI World 2026"/></a>
   <a href="certificates/02_Climate_Change_AI_Summer_School.jpg"><img src="https://img.shields.io/badge/Climate%20Change%20AI-Summer%20School%202026-0F766E?style=flat-square" alt="Climate Change AI Summer School 2026"/></a>
   <a href="certificates/03_HSLU_AI_Data_Science_Engineering.jpg"><img src="https://img.shields.io/badge/HSLU%20%C2%B7%20EIT-AI%20in%20Data%20Science-0A66C2?style=flat-square" alt="HSLU and EIT Deep Tech Talent: AI in Data Science"/></a>
@@ -68,9 +67,8 @@ master:   Energy & Green Hydrogen
           (System Analysis), WASCAL
 engineer: Master 2 Electrical Eng.,
           Automation & Computer Science
-recent:   Data Science Internship,
-          AMDOR Analytics 2026 (completed,
-          3 case studies shipped)
+now:      Data Science Internship,
+          AMDOR Analytics 2026
 teaches:  Python Bootcamp for Energy
           Systems Analysis, IMP-EGH
 based:    Abidjan · Niamey
@@ -115,16 +113,6 @@ open_to:  [roles, internships, research, teaching]
       <sub>Solar PV sizing, Power-to-X pathways, electrolysis, hydrogen safety and energy-system modelling.</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🧪 Honest evaluation</strong><br>
-      <sub>Splits that match the real question (by patient, by time), choices made by cross-validation with a rule fixed in advance, a test set used once, and uncertainty reported with every headline number.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🤝 Cross-team delivery</strong><br>
-      <sub>Models handed over as one package with a contract, checks and integration tests, then validated with the app team: joint test 7 / 7 with AI Engineering at AMDOR.</sub>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -149,14 +137,6 @@ open_to:  [roles, internships, research, teaching]
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=15+days" alt="15 days"/><br><sub>Python bootcamp<br>taught at IMP-EGH</sub></td>
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=93.13" alt="93.13"/><br><sub>score: off-grid modelling<br>with MicroGridsPy</sub></td>
   </tr>
-  <tr>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=101%2C766" alt="101,766"/><br><sub>hospital stays<br>modelled for readmission</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=7+%2F+7" alt="7 / 7"/><br><sub>joint app tests passed<br>with AI Engineering</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=2%C3%97" alt="2×"/><br><sub>readmissions found vs<br>a random call list</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=0.669" alt="0.669"/><br><sub>ROC-AUC on 14,906<br>test encounters, used once</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=8+%2F+8" alt="8 / 8"/><br><sub>integration tests of<br>the hand-off package</sub></td>
-    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=17.1+%25" alt="17.1 %"/><br><sub>of discharges flagged<br>at the cost threshold</sub></td>
-  </tr>
 </table>
 
 ---
@@ -166,8 +146,8 @@ open_to:  [roles, internships, research, teaching]
 
 | | Role | Organisation | What I did |
 | :-: | :-- | :-- | :-- |
-| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026 · completed</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, and 30-day hospital readmission risk on 101,766 encounters, delivered as a team model, a hand-off package and an API integrated in the app with AI Engineering (joint test 7/7); saved models, APIs and LaTeX reports ([see below](#amdor)) |
-| 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>Nov 2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
+| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, saved models, APIs and LaTeX reports ([see below](#amdor)) |
+| 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
 | 📊 | **Data Analysis Intern**<br><sub>2026</sub> | VOLTIX | Twelve end-to-end projects: cleaning, statistics, Power BI, Excel and HTML dashboards, LaTeX reports ([see below](#internship)) |
 | 🤖 | **Research Intern**<br><sub>2025 · 6 months</sub> | Lab-Tech Laboratory, Félix Houphouët-Boigny University, Abidjan | AI-based fault diagnosis of squirrel-cage induction motors: **96.3 % accuracy** with an MLP (Python, TensorFlow, scikit-learn), experimental validation and thesis |
 | 🏆 | **ML competitor**<br><sub>2026</sub> | GCI World, Matsuo-Iwasawa Laboratory, University of Tokyo | NFL draft prediction for 3,477 college players: CatBoost, XGBoost and Extra Trees, **OOF AUC 0.8315** (bootstrap, DeLong test); target leakage diagnosed and fixed, unit tests for reproducibility |
@@ -179,33 +159,6 @@ open_to:  [roles, internships, research, teaching]
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt=""/> Featured projects
 
 <sub>Click any picture to open the project.</sub>
-
-<table>
-  <tr>
-    <td valign="top">
-      <p align="center">
-        <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds"><img src="https://raw.githubusercontent.com/koffifidelek59-collab/hospital-readmission-ds/main/figures/team/fig_team_threshold.png" alt="Cost of each threshold and share of discharges flagged, on validation" width="92%"/></a>
-      </p>
-      <h3>🏥 <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds">Hospital Readmission Risk: from Raw Records to a Tested App</a> &nbsp;<sub>⭐ flagship · team project</sub></h3>
-      <p><strong>Who comes back within 30 days, and whom should the care team call first?</strong> 101,766 stays of patients with diabetes in 130 US hospitals, taken from the raw file to a model running in an app.</p>
-      <ul>
-        <li>11 of 11 data checks; split by patient, so no patient is ever seen in training and in test</li>
-        <li>Two models compared on the same five folds with a rule fixed in advance; the team XGBoost model won 5 of 5 folds and was rebuilt independently (identical probabilities)</li>
-        <li>Threshold set by cost (a missed readmission counts five extra calls); test used once: <b>ROC-AUC 0.669</b>, PR-AUC 0.227, twice the yield of a random call list</li>
-        <li>One hand-off package (8 / 8 integration tests) and a FastAPI service, integrated in the app with AI Engineering: <b>joint test 7 / 7</b></li>
-        <li>Watch points stated openly: drift over time, a recall gap between women and men, first-time admissions</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/XGBoost-2E8B57?style=flat-square" alt="XGBoost"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
-      <img src="https://img.shields.io/badge/Joint%20test-7%2F7%20passed-22C55E?style=flat-square" alt="Joint test 7 of 7 passed"/>
-      <img src="https://img.shields.io/badge/Report-14%20pages-B51963?style=flat-square" alt="Report, 14 pages"/>
-    </td>
-  </tr>
-</table>
-
 
 <table>
   <tr>
@@ -332,21 +285,6 @@ open_to:  [roles, internships, research, teaching]
 
 <sub>One business case per week, from the supplied data to a decision: validation design, models compared fairly, uncertainty quantified, a saved model, a report and a Friday presentation.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-completed-22C55E?style=flat-square" alt="Status: completed"/>
-  <img src="https://img.shields.io/badge/Duration-28%20Nov%20to%2020%20Dec%202026-0A66C2?style=flat-square" alt="28 November to 20 December 2026"/>
-  <img src="https://img.shields.io/badge/Case%20studies-3-0E7490?style=flat-square" alt="Three case studies"/>
-  <img src="https://img.shields.io/badge/Public%20repositories-3-181717?style=flat-square&logo=github&logoColor=white" alt="Three public repositories"/>
-  <img src="https://img.shields.io/badge/Saved%20models-3-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Three saved models"/>
-  <img src="https://img.shields.io/badge/FastAPI%20services-2-009688?style=flat-square&logo=fastapi&logoColor=white" alt="Two FastAPI services"/>
-</p>
-
-| Week | Business question | Method | Headline result | Delivered |
-| :-: | :-- | :-- | :-- | :-- |
-| **1** | [Which machine operations should maintenance inspect first?](https://github.com/koffifidelek59-collab/amdor-machine-failure) | XGBoost with physical features, chronological test, SHAP, Kaplan-Meier | The riskiest 2 % of operations hold **72 %** of the failures | Notebook, saved model, 18-page report |
-| **2** | [Which customers does the e-mail actually change?](https://github.com/koffifidelek59-collab/amdor-email-uplift) | Randomised experiment check, S-, T- and X-learners, Qini curve, bootstrap | Top 30 %: **+8.4 points** vs +6.1 at random, about 445 more visits | Notebook, saved model, API, 21-page report |
-| **3** | [Who comes back to hospital within 30 days?](https://github.com/koffifidelek59-collab/hospital-readmission-ds) | Split by patient, shared folds, threshold by cost, test used once; team project | **ROC-AUC 0.669**, twice the yield of a random call list; joint app test **7 / 7** | Package, API, tests, 14-page report |
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -384,26 +322,6 @@ open_to:  [roles, internships, research, teaching]
       <img src="https://img.shields.io/badge/Report-21%20pages-B51963?style=flat-square" alt="Report, 21 pages"/>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <p align="center">
-        <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds"><img src="https://raw.githubusercontent.com/koffifidelek59-collab/hospital-readmission-ds/main/figures/fig06_utilisation.png" alt="Readmission rate by length of stay and by prior visits" width="64%"/></a>
-      </p>
-      <h3>🏥 <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds">Hospital Readmission Risk</a></h3>
-      <p><strong>Week 3 · Who comes back within 30 days, and can the information at discharge tell a care team whom to call first?</strong></p>
-      <ul>
-        <li>101,766 encounters, 71,518 patients; past hospital use is the strongest signal (8.4 % to 25.7 % with prior inpatient stays)</li>
-        <li>Team model chosen on shared folds with a rule fixed in advance: Ogheneughwe Godwin AKISE's XGBoost pipeline, rebuilt and packaged by me</li>
-        <li>Threshold 0.16 by cost on validation; test used once: ROC-AUC 0.669 (0.654 to 0.684), calibration 11.2 % vs 11.4 %</li>
-        <li>Official package and FastAPI service integrated in the app with AI Engineering: joint test T1 to T7, 7 / 7 passed</li>
-      </ul>
-      <img src="https://img.shields.io/badge/XGBoost-2E8B57?style=flat-square" alt="XGBoost"/>
-      <img src="https://img.shields.io/badge/Grouped%20CV-1F4E79?style=flat-square" alt="Grouped cross-validation"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/Team%20project-3%20tracks-6A4C93?style=flat-square" alt="Team project, three tracks"/>
-      <img src="https://img.shields.io/badge/Report-14%20pages-B51963?style=flat-square" alt="Report, 14 pages"/>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -431,7 +349,7 @@ open_to:  [roles, internships, research, teaching]
 <a name="teaching"></a>
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> Teaching · Python Bootcamp for Energy Systems Analysis
 
-<sub>Course I designed and taught in <b>November 2026</b> for the <b>Systems Analysis for Green Hydrogen</b> track (Semester 3) of the International Master Programme in Energy and Green Hydrogen (IMP-EGH), Abdou Moumouni University, Niamey. Language: English.</sub>
+<sub>Course I designed and taught for the <b>Systems Analysis for Green Hydrogen</b> track (Semester 3) of the International Master Programme in Energy and Green Hydrogen (IMP-EGH), Abdou Moumouni University, Niamey. Language: English.</sub>
 
 <p align="center">
   <img src="teaching/python_bootcamp_kickoff.jpg" width="49%" alt="Python Bootcamp kick-off slide: Python for Energy Systems Analysis, from the first line of code to PyPSA in 15 days"/>
@@ -516,7 +434,6 @@ flowchart LR
 | 📝 **Documented** | Technical report in LaTeX, data dictionary, cleaning log, build guide |
 | ⚖️ **Honest** | Limitations and non-causal readings stated in every project |
 | 🎯 **Decision-oriented** | Each insight linked to evidence, an action and an owner |
-| 📦 **Shippable** | Models delivered as a package with a contract, checks and tests that another team can run, as in the AMDOR joint test with AI Engineering (7 / 7) |
 
 ---
 
@@ -726,14 +643,8 @@ koffifidelek59@gmail.com
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="32" alt=""/> GitHub activity
 
 <p align="center">
-  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"/>
-    <img src="profile-summary-card-output/github/3-stats.svg" width="48%" alt="GitHub statistics"/>
-  </picture></a>
-  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
-    <img src="profile-summary-card-output/github/1-repos-per-language.svg" width="48%" alt="Repositories per language"/>
-  </picture></a>
+  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=koffifidelek59-collab&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=0A66C2&icon_color=0E7490" width="48%" alt="GitHub statistics"/></a>
+  <a href="https://github.com/koffifidelek59-collab?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koffifidelek59-collab&layout=compact&hide_border=true&theme=transparent&title_color=0A66C2" width="48%" alt="Top languages"/></a>
 </p>
 
 <p align="center">
