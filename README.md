@@ -137,6 +137,14 @@ open_to:  [roles, internships, research, teaching]
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=15+days" alt="15 days"/><br><sub>Python bootcamp<br>taught at IMP-EGH</sub></td>
     <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=93.13" alt="93.13"/><br><sub>score: off-grid modelling<br>with MicroGridsPy</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=101%2C766" alt="101,766"/><br><sub>hospital stays<br>modelled for readmission</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=7+%2F+7" alt="7 / 7"/><br><sub>joint app tests passed<br>with AI Engineering</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=2%C3%97" alt="2×"/><br><sub>readmissions found vs<br>a random call list</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0A66C2&center=true&vCenter=true&repeat=false&width=150&height=46&lines=0.669" alt="0.669"/><br><sub>ROC-AUC on 14,906<br>test encounters, used once</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0E7490&center=true&vCenter=true&repeat=false&width=150&height=46&lines=8+%2F+8" alt="8 / 8"/><br><sub>integration tests of<br>the hand-off package</sub></td>
+    <td align="center" width="16%"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1200&pause=100000&color=0F766E&center=true&vCenter=true&repeat=false&width=150&height=46&lines=17.1+%25" alt="17.1 %"/><br><sub>of discharges flagged<br>at the cost threshold</sub></td>
+  </tr>
 </table>
 
 ---
@@ -146,7 +154,7 @@ open_to:  [roles, internships, research, teaching]
 
 | | Role | Organisation | What I did |
 | :-: | :-- | :-- | :-- |
-| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, saved models, APIs and LaTeX reports ([see below](#amdor)) |
+| 🧠 | **Data Science Intern**<br><sub>28 Nov to 20 Dec 2026</sub> | AMDOR Analytics (ID AMD-2026-47791) | Weekly end-to-end case studies: predictive maintenance on 10,000 machine operations, uplift modelling on a 64,000-customer e-mail experiment, and 30-day hospital readmission risk on 101,766 encounters, delivered as a team model, a hand-off package and an API integrated in the app with AI Engineering (joint test 7/7); saved models, APIs and LaTeX reports ([see below](#amdor)) |
 | 👨‍🏫 | **Instructor, Python Bootcamp**<br><sub>Nov 2026 · 15 days</sub> | IMP-EGH, Abdou Moumouni University, Niamey | Designed and taught a 15-day course, from the first line of code to PyPSA, for the Systems Analysis track: slides, notes, notebooks, 135 exercises, teacher guides ([see below](#teaching)) |
 | 📊 | **Data Analysis Intern**<br><sub>2026</sub> | VOLTIX | Twelve end-to-end projects: cleaning, statistics, Power BI, Excel and HTML dashboards, LaTeX reports ([see below](#internship)) |
 | 🤖 | **Research Intern**<br><sub>2025 · 6 months</sub> | Lab-Tech Laboratory, Félix Houphouët-Boigny University, Abidjan | AI-based fault diagnosis of squirrel-cage induction motors: **96.3 % accuracy** with an MLP (Python, TensorFlow, scikit-learn), experimental validation and thesis |
@@ -159,6 +167,33 @@ open_to:  [roles, internships, research, teaching]
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt=""/> Featured projects
 
 <sub>Click any picture to open the project.</sub>
+
+<table>
+  <tr>
+    <td valign="top">
+      <p align="center">
+        <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds"><img src="https://raw.githubusercontent.com/koffifidelek59-collab/hospital-readmission-ds/main/figures/team/fig_team_threshold.png" alt="Cost of each threshold and share of discharges flagged, on validation" width="92%"/></a>
+      </p>
+      <h3>🏥 <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds">Hospital Readmission Risk: from Raw Records to a Tested App</a> &nbsp;<sub>⭐ flagship · team project</sub></h3>
+      <p><strong>Who comes back within 30 days, and whom should the care team call first?</strong> 101,766 stays of patients with diabetes in 130 US hospitals, taken from the raw file to a model running in an app.</p>
+      <ul>
+        <li>11 of 11 data checks; split by patient, so no patient is ever seen in training and in test</li>
+        <li>Two models compared on the same five folds with a rule fixed in advance; the team XGBoost model won 5 of 5 folds and was rebuilt independently (identical probabilities)</li>
+        <li>Threshold set by cost (a missed readmission counts five extra calls); test used once: <b>ROC-AUC 0.669</b>, PR-AUC 0.227, twice the yield of a random call list</li>
+        <li>One hand-off package (8 / 8 integration tests) and a FastAPI service, integrated in the app with AI Engineering: <b>joint test 7 / 7</b></li>
+        <li>Watch points stated openly: drift over time, a recall gap between women and men, first-time admissions</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/XGBoost-2E8B57?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+      <img src="https://img.shields.io/badge/Joint%20test-7%2F7%20passed-22C55E?style=flat-square" alt="Joint test 7 of 7 passed"/>
+      <img src="https://img.shields.io/badge/Report-14%20pages-B51963?style=flat-square" alt="Report, 14 pages"/>
+    </td>
+  </tr>
+</table>
+
 
 <table>
   <tr>
@@ -320,6 +355,26 @@ open_to:  [roles, internships, research, teaching]
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
       <img src="https://img.shields.io/badge/Report-21%20pages-B51963?style=flat-square" alt="Report, 21 pages"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p align="center">
+        <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds"><img src="https://raw.githubusercontent.com/koffifidelek59-collab/hospital-readmission-ds/main/figures/fig06_utilisation.png" alt="Readmission rate by length of stay and by prior visits" width="64%"/></a>
+      </p>
+      <h3>🏥 <a href="https://github.com/koffifidelek59-collab/hospital-readmission-ds">Hospital Readmission Risk</a></h3>
+      <p><strong>Week 3 · Who comes back within 30 days, and can the information at discharge tell a care team whom to call first?</strong></p>
+      <ul>
+        <li>101,766 encounters, 71,518 patients; past hospital use is the strongest signal (8.4 % to 25.7 % with prior inpatient stays)</li>
+        <li>Team model chosen on shared folds with a rule fixed in advance: Ogheneughwe Godwin AKISE's XGBoost pipeline, rebuilt and packaged by me</li>
+        <li>Threshold 0.16 by cost on validation; test used once: ROC-AUC 0.669 (0.654 to 0.684), calibration 11.2 % vs 11.4 %</li>
+        <li>Official package and FastAPI service integrated in the app with AI Engineering: joint test T1 to T7, 7 / 7 passed</li>
+      </ul>
+      <img src="https://img.shields.io/badge/XGBoost-2E8B57?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/Grouped%20CV-1F4E79?style=flat-square" alt="Grouped cross-validation"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Team%20project-3%20tracks-6A4C93?style=flat-square" alt="Team project, three tracks"/>
+      <img src="https://img.shields.io/badge/Report-14%20pages-B51963?style=flat-square" alt="Report, 14 pages"/>
     </td>
   </tr>
 </table>
